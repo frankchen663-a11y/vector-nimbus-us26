@@ -9,48 +9,48 @@ White-ball hits = parentheses
 PB hit = PB number in parentheses
 
 Latest Draw
+DRAW: 01 28 34 39 44 | PB: 16
+VIP 1: 04 23 29 51 57 | PB: 20
+Result: White 0
+VIP 2: 09 43 (44) 45 68 | PB: 14
+Result: White 1
+VIP 3: (01) 18 32 48 58 | PB: 23
+Result: White 1
+------------------------
+Previous 1
+DRAW: 01 04 32 51 68 | PB: 23
+VIP 1: 09 29 42 (51) 57 | PB: 20
+Result: White 1
+VIP 2: 43 44 45 56 (68) | PB: 14
+Result: White 1
+VIP 3: 18 23 36 48 58 | PB: 02
+Result: White 0
+------------------------
+Previous 2
+DRAW: 01 25 38 44 67 | PB: 02
+VIP 1: 43 45 51 56 68 | PB: 20
+Result: White 0
+VIP 2: 18 23 36 48 58 | PB: 14
+Result: White 0
+VIP 3: 09 13 29 42 57 | PB: 23
+Result: White 0
+------------------------
+Previous 3
+DRAW: 23 43 57 58 68 | PB: 12
+VIP 1: 13 18 42 44 51 | PB: 20
+Result: White 0
+VIP 2: 07 29 34 45 56 | PB: 14
+Result: White 0
+VIP 3: 04 09 36 48 (58) | PB: 23
+Result: White 1
+------------------------
+Previous 4
 DRAW: 07 09 27 40 58 | PB: 19
 VIP 1: 04 29 49 51 56 | PB: 20
 Result: White 0
 VIP 2: 36 44 45 48 57 | PB: 14
 Result: White 0
 VIP 3: 13 18 34 42 50 | PB: 23
-Result: White 0
-------------------------
-Previous 1
-DRAW: 05 29 33 36 45 | PB: 22
-VIP 1: 04 34 42 50 51 | PB: 20
-Result: White 0
-VIP 2: 18 41 44 49 56 | PB: 14
-Result: White 0
-VIP 3: 13 15 (45) 48 57 | PB: 23
-Result: White 1
-------------------------
-Previous 2
-DRAW: 18 31 43 51 62 | PB: 12
-VIP 1: 41 44 49 (51) 56 | PB: 20
-Result: White 1
-VIP 2: 13 15 45 48 57 | PB: 14
-Result: White 0
-VIP 3: 04 34 42 50 60 | PB: 23
-Result: White 0
-------------------------
-Previous 3
-DRAW: 17 35 48 60 69 | PB: 17
-VIP 1: 13 15 45 51 57 | PB: 20
-Result: White 0
-VIP 2: 04 08 34 42 50 | PB: 14
-Result: White 0
-VIP 3: 18 41 44 49 56 | PB: 23
-Result: White 0
-------------------------
-Previous 4
-DRAW: 09 44 49 51 68 | PB: 04
-VIP 1: 04 15 18 42 57 | PB: 20
-Result: White 0
-VIP 2: 03 45 50 (51) 56 | PB: 14
-Result: White 1
-VIP 3: 08 13 34 41 48 | PB: 23
 Result: White 0
 ------------------------
 

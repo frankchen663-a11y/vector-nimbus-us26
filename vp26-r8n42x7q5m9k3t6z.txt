@@ -2,13 +2,13 @@ US Draw AI
 VIP PICKS
 
 VIP 1
-13 18 42 44 51 | PB: 20
+01 18 32 58 68 | PB: 20
 
 VIP 2
-07 29 34 45 56 | PB: 14
+04 23 29 51 57 | PB: 14
 
 VIP 3
-04 09 36 48 58 | PB: 23
+09 34 43 44 45 | PB: 23
 
 MODEL PERFORMANCE
 Last 260 true walk-forward draws
@@ -20,7 +20,7 @@ White 2+ Lift: +1.19 percentage points
 At least one VIP group White 3+: 2/260 = 0.77%
 
 ORDINARY / SINGLE WHITE GROUP
-White 2+: 13/260 = 5.00%
+White 2+: 14/260 = 5.38%
 Random single-group White 2+ baseline: 3.89%
 White 3+: 0/260 = 0.00%
 
