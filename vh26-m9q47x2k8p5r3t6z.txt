@@ -9,6 +9,42 @@ White-ball hits = parentheses
 PB hit = PB number in parentheses
 
 Latest Draw
+DRAW: 19 33 51 54 55 | PB: 25
+VIP 1: 04 08 44 (51) 68 | PB: 20
+Result: White 1
+VIP 2: 03 34 36 58 60 | PB: 14
+Result: White 0
+VIP 3: 01 (19) 38 57 69 | PB: 23
+Result: White 1
+------------------------
+Previous 1
+DRAW: 11 19 46 47 60 | PB: 05
+VIP 1: 03 38 44 58 (60) | PB: 20
+Result: White 1
+VIP 2: 01 04 57 68 69 | PB: 14
+Result: White 0
+VIP 3: 08 34 36 45 51 | PB: 23
+Result: White 0
+------------------------
+Previous 2
+DRAW: 03 06 19 60 69 | PB: 19
+VIP 1: 04 44 45 58 68 | PB: 20
+Result: White 0
+VIP 2: 01 32 34 36 57 | PB: 14
+Result: White 0
+VIP 3: (03) 08 23 38 51 | PB: 23
+Result: White 1
+------------------------
+Previous 3
+DRAW: 03 08 36 38 44 | PB: 07
+VIP 1: 01 18 32 58 68 | PB: 20
+Result: White 0
+VIP 2: 04 23 29 51 57 | PB: 14
+Result: White 0
+VIP 3: 09 34 43 (44) 45 | PB: 23
+Result: White 1
+------------------------
+Previous 4
 DRAW: 01 28 34 39 44 | PB: 16
 VIP 1: 04 23 29 51 57 | PB: 20
 Result: White 0
@@ -16,42 +52,6 @@ VIP 2: 09 43 (44) 45 68 | PB: 14
 Result: White 1
 VIP 3: (01) 18 32 48 58 | PB: 23
 Result: White 1
-------------------------
-Previous 1
-DRAW: 01 04 32 51 68 | PB: 23
-VIP 1: 09 29 42 (51) 57 | PB: 20
-Result: White 1
-VIP 2: 43 44 45 56 (68) | PB: 14
-Result: White 1
-VIP 3: 18 23 36 48 58 | PB: 02
-Result: White 0
-------------------------
-Previous 2
-DRAW: 01 25 38 44 67 | PB: 02
-VIP 1: 43 45 51 56 68 | PB: 20
-Result: White 0
-VIP 2: 18 23 36 48 58 | PB: 14
-Result: White 0
-VIP 3: 09 13 29 42 57 | PB: 23
-Result: White 0
-------------------------
-Previous 3
-DRAW: 23 43 57 58 68 | PB: 12
-VIP 1: 13 18 42 44 51 | PB: 20
-Result: White 0
-VIP 2: 07 29 34 45 56 | PB: 14
-Result: White 0
-VIP 3: 04 09 36 48 (58) | PB: 23
-Result: White 1
-------------------------
-Previous 4
-DRAW: 07 09 27 40 58 | PB: 19
-VIP 1: 04 29 49 51 56 | PB: 20
-Result: White 0
-VIP 2: 36 44 45 48 57 | PB: 14
-Result: White 0
-VIP 3: 13 18 34 42 50 | PB: 23
-Result: White 0
 ------------------------
 
 Note: Each historical row uses only information available before that draw.
