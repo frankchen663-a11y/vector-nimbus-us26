@@ -3,7 +3,7 @@ US Draw AI
 TODAY'S PICKS
 
 WHITE BALLS
-01 19 44 XX XX
+01 03 06 XX XX
 
 POWERBALL CANDIDATES
 20 / 14 / 23
@@ -11,7 +11,6 @@ POWERBALL CANDIDATES
 2 WHITE-BALL PICKS ARE LOCKED FOR VIP
 
 MODEL PERFORMANCE
-
 Last 260 true walk-forward draws
 
 VIP WHITE BALLS - 3 DISJOINT GROUPS
@@ -26,12 +25,12 @@ Random single-group White 2+ baseline: 3.89%
 White 3+: 0/260 = 0.00%
 
 POWERBALL
-PB Top-3 Hit Rate: 31/260 = 11.92%
+PB Top-3 Hit Rate: 30/260 = 11.54%
 Random Top-3 Coverage: 11.54%
-PB Lift: +0.38 percentage points
+PB Lift: +0.00 percentage points
 
 PRIZE-QUALIFYING RATE - 3 VIP TICKETS
-32/260 = 12.31%
+31/260 = 11.92%
 
 Engine: White EWMA half-life 10; PB EWMA half-life 160.
 Historical backtests do not guarantee future results.
