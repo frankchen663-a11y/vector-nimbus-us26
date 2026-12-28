@@ -9,6 +9,15 @@ White-ball hits = parentheses
 PB hit = PB number in parentheses
 
 Latest Draw
+DRAW: 27 40 52 65 66 | PB: 03
+VIP 1: 06 44 55 56 60 | PB: 20
+Result: White 0
+VIP 2: 03 41 46 51 58 | PB: 14
+Result: White 0
+VIP 3: 01 19 28 31 54 | PB: 23
+Result: White 0
+------------------------
+Previous 1
 DRAW: 31 41 46 55 64 | PB: 19
 VIP 1: 03 50 51 58 60 | PB: 20
 Result: White 0
@@ -17,7 +26,7 @@ Result: White 1
 VIP 3: 06 44 54 56 68 | PB: 23
 Result: White 0
 ------------------------
-Previous 1
+Previous 2
 DRAW: 03 06 10 28 52 | PB: 08
 VIP 1: 01 (06) 44 49 54 | PB: 20
 Result: White 1
@@ -26,7 +35,7 @@ Result: White 0
 VIP 3: (03) 19 36 50 55 | PB: 23
 Result: White 1
 ------------------------
-Previous 2
+Previous 3
 DRAW: 06 50 54 58 66 | PB: 25
 VIP 1: 01 03 38 44 68 | PB: 20
 Result: White 0
@@ -35,7 +44,7 @@ Result: White 0
 VIP 3: 02 19 33 49 60 | PB: 23
 Result: White 0
 ------------------------
-Previous 3
+Previous 4
 DRAW: 01 02 49 55 56 | PB: 11
 VIP 1: 38 51 60 68 69 | PB: 20
 Result: White 0
@@ -43,15 +52,6 @@ VIP 2: (01) 04 19 36 (55) | PB: 14
 Result: White 2
 VIP 3: 03 08 33 34 44 | PB: 23
 Result: White 0
-------------------------
-Previous 4
-DRAW: 19 33 51 54 55 | PB: 25
-VIP 1: 04 08 44 (51) 68 | PB: 20
-Result: White 1
-VIP 2: 03 34 36 58 60 | PB: 14
-Result: White 0
-VIP 3: 01 (19) 38 57 69 | PB: 23
-Result: White 1
 ------------------------
 
 Note: Each historical row uses only information available before that draw.
