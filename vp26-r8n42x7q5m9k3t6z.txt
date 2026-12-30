@@ -2,13 +2,13 @@ US Draw AI
 VIP PICKS
 
 VIP 1
-06 44 46 55 58 | PB: 20
+01 19 52 54 55 | PB: 20
 
 VIP 2
-03 40 51 54 66 | PB: 14
+06 40 44 58 60 | PB: 14
 
 VIP 3
-01 19 28 52 60 | PB: 23
+03 43 46 51 66 | PB: 23
 
 MODEL PERFORMANCE
 Last 260 true walk-forward draws
